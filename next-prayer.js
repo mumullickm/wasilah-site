@@ -222,6 +222,78 @@
     var span = next.at - prev.at;
     var done = span > 0 ? Math.min(1, Math.max(0, (now - prev.at) / span)) : 0;
     progressEl.style.transform = 'scaleX(' + done.toFixed(4) + ')';
+    drawArc(next, prev, idx, now);
+  }
+
+
+  /* ---- the day arc ------------------------------------------ */
+  /* Six stations along one arc, today's Fajr through to tomorrow's, with
+     the sun placed by how far the current window has run. The same maths
+     as the bar's progress, drawn as the day it describes. */
+  var arcRoot = document.querySelector('[data-day-arc]');
+  var arc = null;
+
+  function initArc() {
+    if (!arcRoot) return;
+    var svg = arcRoot.querySelector('svg');
+    var path = svg && svg.querySelector('.arc-base');
+    var done = svg && svg.querySelector('.arc-done');
+    if (!svg || !path || !done || !path.getTotalLength) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    function el(name, attrs, parent) {
+      var n = document.createElementNS(NS, name);
+      for (var k in attrs) n.setAttribute(k, attrs[k]);
+      (parent || svg).appendChild(n);
+      return n;
+    }
+    var L = path.getTotalLength();
+    if (!L) return;
+    done.setAttribute('stroke-dasharray', L + ' ' + L);
+    done.setAttribute('stroke-dashoffset', String(L));
+    var ray = el('line', { 'class': 'arc-sun-ray' });
+    var stations = [];
+    for (var i = 0; i < 6; i++) {
+      var pt = path.getPointAtLength(L * i / 5);
+      var g = el('g', { 'class': 'arc-station' });
+      el('circle', { 'class': 'arc-tick', cx: pt.x, cy: pt.y, r: 6 }, g);
+      var name = el('text', { 'class': 'arc-name', x: pt.x, y: pt.y + 36, 'text-anchor': 'middle' }, g);
+      var time = el('text', { 'class': 'arc-time', x: pt.x, y: pt.y + 62, 'text-anchor': 'middle' }, g);
+      stations.push({ g: g, name: name, time: time });
+    }
+    var halo = el('circle', { 'class': 'arc-sun-halo', r: 20 });
+    var sun = el('circle', { 'class': 'arc-sun', r: 7 });
+    arc = { path: path, done: done, L: L, stations: stations, sun: sun, halo: halo, ray: ray, key: null };
+  }
+
+  function drawArc(next, prev, idx, now) {
+    if (!arc) return;
+    // walk back to the fajr that opened this day
+    var f = idx - 1;
+    while (f > 0 && times[f].key !== 'fajr') f--;
+    if (times[f].key !== 'fajr' || f + 5 >= times.length) return;
+    var s = idx - 1 - f; // which of the five windows we are in
+    var span = next.at - prev.at;
+    var done = span > 0 ? Math.min(1, Math.max(0, (now - prev.at) / span)) : 0;
+    var frac = (s + done) / 5;
+    var stamp = f + ':' + idx;
+    if (arc.key !== stamp) {
+      arc.key = stamp;
+      for (var i = 0; i < 6; i++) {
+        var t = times[f + i];
+        var st = arc.stations[i];
+        st.name.textContent = COPY.names[t.key];
+        st.time.textContent = timeFormat.format(new Date(t.at));
+        st.g.setAttribute('class', 'arc-station' + (i <= s ? ' is-past' : '') + (i === s + 1 ? ' is-next' : ''));
+      }
+    }
+    var pt = arc.path.getPointAtLength(arc.L * frac);
+    var x = pt.x.toFixed(2), y = pt.y.toFixed(2);
+    arc.sun.setAttribute('cx', x); arc.sun.setAttribute('cy', y);
+    arc.halo.setAttribute('cx', x); arc.halo.setAttribute('cy', y);
+    arc.ray.setAttribute('x1', x); arc.ray.setAttribute('y1', (pt.y + 10).toFixed(2));
+    arc.ray.setAttribute('x2', x); arc.ray.setAttribute('y2', '270');
+    arc.done.setAttribute('stroke-dashoffset', (arc.L * (1 - frac)).toFixed(2));
+    arcRoot.classList.add('is-live');
   }
 
   /* ---- location, only ever on a click ----------------------- */
@@ -307,6 +379,7 @@
   }
 
   try {
+    initArc();
     var saved = restore();
     apply(saved ? { lat: saved.lat, lng: saved.lng, tz: browserZone(), mine: true } : DHAKA);
     initPlaceToggle();

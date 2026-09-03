@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600;700&family=Amiri:wght@400;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Amiri:wght@400;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <meta property="og:title" content="ওয়াসিলাহ: নামাজের সময়সূচি, কুরআন, হাদিস ও কিবলা">
     <meta property="og:description" content="বাংলাদেশের জন্য তৈরি একটি বিনামূল্যের ইসলামিক অ্যাপ। নামাজের সময়, আজান, কিবলা, বাংলায় কুরআন ও হাদিস, টাকায় যাকাত এবং দীন ইন্টেলিজেন্স।">
@@ -41,7 +41,7 @@
     <meta name="twitter:description" content="বাংলাদেশের জন্য তৈরি একটি বিনামূল্যের ইসলামিক অ্যাপ। বিজ্ঞাপন নেই, অফলাইনেও চলে।">
     <meta name="twitter:image" content="https://wasilah.site/og-wasilah-v2.jpg">
     <meta name="twitter:image:alt" content="ওয়াসিলাহ: বাংলাদেশের জন্য বিনামূল্যের ইসলামিক অ্যাপ। নামাজের সময়, কুরআন, হাদিস ও কিবলা।">
-    <link rel="stylesheet" href="/site.css?v=perfect-20260815b">
+    <link rel="stylesheet" href="/site.css?v=day-20260903">
 
     <script type="application/ld+json">
       [
@@ -402,7 +402,7 @@
         <div class="hero-stage">
           <p class="hero-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
           <!-- ব্যাজ ক্যাপশন: প্লে ৪.৮, অ্যাপ স্টোর ৪.৬ (ASC worldwide, 2026-08-15); হাতে আপডেট করুন -->
-          <h1 id="hero-title" class="hero-display">আল্লাহর নিকটে থাকুন।</h1>
+          <h1 id="hero-title" class="hero-display">আল্লাহর <em>নিকটে</em> থাকুন।</h1>
           <p class="hero-tagline">নামাজের সময়, কুরআন, হাদিস ও কিবলা। বাংলা, ইংরেজি ও আরবিতে। সম্পূর্ণ বিনামূল্যে, অফলাইনেও চলে।</p>
           <div class="hero-cta-row">
             <a class="store-button" id="app-store-link" href="https://apps.apple.com/app/id6767919573" target="_blank" rel="noopener" aria-label="অ্যাপ স্টোর থেকে ওয়াসিলাহ ডাউনলোড করুন, রেটিং ৪.৬">
@@ -413,6 +413,13 @@
               <img class="store-badge" src="/Google_Play.svg?v=20260606b" alt="গুগল প্লেতে পাওয়া যাচ্ছে" width="200" height="60">
                 <span class="store-note store-note--rating">গুগল প্লে-তে ৪.৮</span>
             </a>
+          </div>
+          <div class="day-arc" data-day-arc aria-hidden="true">
+            <svg viewBox="0 0 1000 340" preserveAspectRatio="xMidYMid meet" focusable="false">
+              <line class="arc-horizon" x1="30" y1="270" x2="970" y2="270"/>
+              <path class="arc-base" d="M 30 270 Q 500 -110 970 270"/>
+              <path class="arc-done" d="M 30 270 Q 500 -110 970 270"/>
+            </svg>
           </div>
           <div class="np-shell" hidden>
             <div class="next-prayer" data-next-prayer data-lang="bn" role="status" aria-live="off">
@@ -435,10 +442,70 @@
         </div>
       </section>
 
+      <section class="section showcase-section" id="app" aria-labelledby="showcase-title">
+        <div class="showcase-inner">
+          <div class="showcase-copy">
+            <p class="section-label">অ্যাপটি</p>
+            <h2 id="showcase-title">পুরো দ্বীন, <em>আপনার পকেটে।</em></h2>
+            <p>নামাজের সময়, সম্পূর্ণ কুরআন, হাদিস, দোয়া, কিবলা ও যাকাত, বাংলা, আরবি ও ইংরেজিতে। সবই ইন্টারনেট ছাড়া পড়া যায়, কোনো অ্যাকাউন্ট লাগে না।</p>
+            <ul class="showcase-claims">
+              <li><svg aria-hidden="true"><use href="#wsl-salah"></use></svg><span><strong>আপনি যেখানে, সময় সেখানকার</strong>সময় হিসাব হয় আপনার ফোনেই, আপনার লোকেশন থেকে, কোনো শহরের টেবিল থেকে নয়।</span></li>
+              <li><svg aria-hidden="true"><use href="#wsl-quran"></use></svg><span><strong>কুরআন, অফলাইনে</strong>প্রতিটি সূরা আরবিতে, পাশে বাংলা ও ইংরেজি অনুবাদ, ইন্টারনেট ছাড়াই।</span></li>
+              <li><svg class="is-line" aria-hidden="true"><use href="#icon-shield"></use></svg><span><strong>লোকেশন আপনার ফোনেই থাকে</strong>নামাজের সময় ও কিবলার জন্য ফোনেই ব্যবহার হয়, কোথাও পাঠানো হয় না। সাইন-আপ নেই, বিজ্ঞাপন নেই।</span></li>
+            </ul>
+          </div>
+          <div class="showcase-phones" aria-hidden="true">
+            <img class="phone phone--l" src="/shots/phone-quran.webp" srcset="/shots/phone-quran@half.webp 258w, /shots/phone-quran.webp 515w" sizes="(max-width: 860px) 27vw, 17vw" alt="" width="515" height="1110" loading="lazy" decoding="async">
+            <img class="phone phone--c" src="/shots/phone-home.webp" srcset="/shots/phone-home@half.webp 258w, /shots/phone-home.webp 515w" sizes="(max-width: 860px) 27vw, 17vw" alt="" width="515" height="1110" loading="lazy" decoding="async">
+            <img class="phone phone--r" src="/shots/phone-salah.webp" srcset="/shots/phone-salah@half.webp 258w, /shots/phone-salah.webp 515w" sizes="(max-width: 860px) 27vw, 17vw" alt="" width="515" height="1110" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </section>
+
+      <section class="section day-section" id="day" aria-labelledby="day-title">
+        <div class="section-copy is-left">
+          <p class="section-label">ওয়াসিলাহর সাথে একটি দিন</p>
+          <h2 id="day-title">দিনে পাঁচবার, <em>ওয়াসিলাহ আগে থেকেই আছে।</em></h2>
+          <p>ওয়াসিলাহ গড়া হয়েছে দিনের ছকেই। প্রতিটি নামাজের সময়ে এটি কী করে, দেখুন।</p>
+        </div>
+        <ol class="day-line" role="list">
+          <li class="day-step">
+            <span class="day-ar" lang="ar">فجر</span>
+            <p class="day-kicker">ফজর</p>
+            <h3>আজান আপনাকে জাগায়</h3>
+            <p>আপনার লোকেশনের ঠিক মিনিটে নোটিফিকেশন। রমজানে সেহরির সময় একই স্ক্রিনে।</p>
+          </li>
+          <li class="day-step">
+            <span class="day-ar" lang="ar">ظهر</span>
+            <p class="day-kicker">যোহর</p>
+            <h3>হোম স্ক্রিনে, হাতের ঘড়িতেও</h3>
+            <p>পরের নামাজ উইজেটে, আর আপনার ওয়াচে। শুক্রবারে যোহরের জায়গায় নিজে থেকেই জুমা।</p>
+          </li>
+          <li class="day-step">
+            <span class="day-ar" lang="ar">عصر</span>
+            <p class="day-kicker">আসর</p>
+            <h3>ফেরার পথে একটি সূরা</h3>
+            <p>সম্পূর্ণ কুরআন, আরবির পাশে বাংলা ও ইংরেজি, ইন্টারনেট ছাড়াই।</p>
+          </li>
+          <li class="day-step">
+            <span class="day-ar" lang="ar">مغرب</span>
+            <p class="day-kicker">মাগরিব</p>
+            <h3>ইফতার, তারপর সন্ধ্যার জিকির</h3>
+            <p>রমজানে ইফতারের কাউন্টডাউন, আর নামাজের পরেই সন্ধ্যার আজকার।</p>
+          </li>
+          <li class="day-step">
+            <span class="day-ar" lang="ar">عشاء</span>
+            <p class="day-kicker">এশা</p>
+            <h3>ঘুমের আগে একটি হাদিস</h3>
+            <p>তিন ভাষায় সহিহ হাদিস, ৯৯ নাম, আর রাতের দোয়া।</p>
+          </li>
+        </ol>
+      </section>
+
       <section class="section learn-section" id="learn" aria-labelledby="learn-title">
         <div class="section-copy narrow">
           <p class="section-label">নামাজ শিখুন</p>
-          <h2 id="learn-title">নামাজ পড়তে শিখছেন? ওয়াসিলাহ ধাপে ধাপে শেখায়।</h2>
+          <h2 id="learn-title">নামাজ পড়তে শিখছেন? <em>ওয়াসিলাহ ধাপে ধাপে শেখায়।</em></h2>
           <p>পাঁচ ওয়াক্ত নামাজ ও বিতরের পূর্ণ নিয়ম, আর অজুর নিয়ম, বাংলা, আরবি ও ইংরেজিতে স্পষ্ট করে দেওয়া। এই দুটি গাইডই ওয়াসিলাহর প্রাণ।</p>
         </div>
         <div class="guide-grid">
@@ -501,6 +568,15 @@
         </div>
       </section>
 
+      <section class="section near-section" id="near" aria-label="কুরআন ২:১৮৬, আমি তো নিকটেই আছি">
+        <div class="near-halo" aria-hidden="true"></div>
+        <div class="near-inner">
+          <p class="near-ar" lang="ar" dir="rtl">فَإِنِّي قَرِيبٌ</p>
+          <p class="near-en">"আমি তো নিকটেই আছি।"</p>
+          <p class="near-ref">সূরা আল-বাকারা, ২:১৮৬</p>
+        </div>
+      </section>
+
       <section class="section listen-section" id="quran-youtube" aria-labelledby="listen-title">
         <style>
           .listen-section .listen-cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 13px 24px; border-radius: var(--r-pill); background: var(--surface-1); border: 1px solid var(--border-2); box-shadow: var(--edge-top); color: var(--ink-strong); font-weight: 600; text-decoration: none; transition: background 0.2s ease, border-color 0.2s ease; }
@@ -510,7 +586,7 @@
         </style>
         <div class="section-copy narrow">
           <p class="section-label">শুনুন</p>
-          <h2 id="listen-title">সম্পূর্ণ কুরআন, ইউটিউবে।</h2>
+          <h2 id="listen-title">সম্পূর্ণ কুরআন, <em>ইউটিউবে।</em></h2>
           <p>১১৪টি সূরার পূর্ণাঙ্গ তেলাওয়াত, শাইখ ইয়াসির আদ-দুসারির কণ্ঠে, প্রতিটি আয়াতের টাইমস্ট্যাম্পসহ। একটি সূরা শুনুন, অথবা পুরো মুসহাফ ধারাবাহিকভাবে চলতে দিন।</p>
           <a class="listen-cta" href="https://www.youtube.com/playlist?list=PLbXMSlg6mVDE" target="_blank" rel="noopener">
             <svg aria-hidden="true"><use href="#icon-youtube"></use></svg>
@@ -521,74 +597,26 @@
       </section>
 
       <section class="section deliver-section" id="features" aria-labelledby="features-title">
-        <div class="section-copy narrow">
+        <div class="section-copy is-left">
           <p class="section-label">যা পাচ্ছেন</p>
-          <h2 id="features-title">সারা দিনের জন্য একটি অ্যাপ।</h2>
+          <h2 id="features-title">সারা দিনের জন্য <em>একটি অ্যাপ।</em></h2>
           <p>কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই, কিছু কিনতে হয় না। সবকিছু আপনার ফোনেই থাকে, ইন্টারনেট ছাড়াই পড়া যায়।</p>
         </div>
 
-        <div class="cap-grid">
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-salah"></use></svg>
-            <h3>নামাজের সময়</h3>
-            <p>আপনার নিজের লোকেশনের সময়, পরের নামাজের লাইভ কাউন্টডাউনসহ।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-mosque"></use></svg>
-            <h3>আজান</h3>
-            <p>প্রতিটি নামাজের নোটিফিকেশন, আর শুক্রবারে জোহরের বদলে জুমা।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-qibla"></use></svg>
-            <h3>কিবলা</h3>
-            <p>আপনি যেখানেই দাঁড়ান, কাবার দিক।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-quran"></use></svg>
-            <h3>কুরআন</h3>
-            <p>সম্পূর্ণ কুরআন আরবিতে, পাশেই বাংলা ও ইংরেজি অনুবাদ।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-hadith"></use></svg>
-            <h3>হাদিস</h3>
-            <p>সহিহ হাদিস, আরবির সাথে বাংলা ও ইংরেজি একসাথে।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-allah"></use></svg>
-            <h3>৯৯ নাম</h3>
-            <p>আসমাউল হুসনা, প্রতিটির অর্থসহ।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-dua"></use></svg>
-            <h3>দোয়া</h3>
-            <p>প্রতিদিনের দোয়া ও জিকির, প্রতিটি প্রয়োজনের জন্য।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-zakat"></use></svg>
-            <h3>যাকাত</h3>
-            <p>নগদ, সোনা, সঞ্চয়, ব্যবসার সম্পদ ও দেনা ধরে টাকায় হিসাব।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-kaaba"></use></svg>
-            <h3>হজ ও উমরাহ</h3>
-            <p>যাওয়ার সময়ের জন্য ধাপে ধাপে গাইড।</p>
-          </article>
-          <article class="cap-tile">
-            <svg aria-hidden="true"><use href="#icon-moon"></use></svg>
-            <h3>রমজান</h3>
-            <p>হিজরি ক্যালেন্ডার, সাথে সেহরি ও ইফতারের সময়।</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-wudu"></use></svg>
-            <h3>নামাজ ও অজুর গাইড</h3>
-            <p>দুটিরই পূর্ণ নিয়ম, ধাপে ধাপে শেখানো।</p>
-          </article>
-          <article class="cap-tile">
-            <svg aria-hidden="true"><use href="#icon-watch"></use></svg>
-            <h3>উইজেট ও ওয়াচ</h3>
-            <p>পরের নামাজ হোম স্ক্রিনে, আর আপনার হাতেও।</p>
-          </article>
-        </div>
+        <ol class="cap-index" role="list">
+          <li><span class="cap-num" aria-hidden="true">০১</span><svg aria-hidden="true"><use href="#wsl-salah"></use></svg><div><h3>নামাজের সময়</h3><p>আপনার নিজের লোকেশনের সময়, পরের নামাজের লাইভ কাউন্টডাউনসহ।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">০২</span><svg aria-hidden="true"><use href="#wsl-mosque"></use></svg><div><h3>আজান</h3><p>প্রতিটি নামাজের নোটিফিকেশন, আর শুক্রবারে যোহরের বদলে জুমা।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">০৩</span><svg aria-hidden="true"><use href="#wsl-qibla"></use></svg><div><h3>কিবলা</h3><p>আপনি যেখানেই দাঁড়ান, কাবার দিক।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">০৪</span><svg aria-hidden="true"><use href="#wsl-quran"></use></svg><div><h3>কুরআন</h3><p>সম্পূর্ণ কুরআন আরবিতে, পাশেই বাংলা ও ইংরেজি অনুবাদ।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">০৫</span><svg aria-hidden="true"><use href="#wsl-hadith"></use></svg><div><h3>হাদিস</h3><p>সহিহ হাদিস, আরবির সাথে বাংলা ও ইংরেজি একসাথে।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">০৬</span><svg aria-hidden="true"><use href="#wsl-allah"></use></svg><div><h3>৯৯ নাম</h3><p>আসমাউল হুসনা, প্রতিটির অর্থসহ।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">০৭</span><svg aria-hidden="true"><use href="#wsl-dua"></use></svg><div><h3>দোয়া</h3><p>প্রতিদিনের দোয়া ও জিকির, প্রতিটি প্রয়োজনের জন্য।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">০৮</span><svg aria-hidden="true"><use href="#wsl-zakat"></use></svg><div><h3>যাকাত</h3><p>নগদ, সোনা, সঞ্চয়, ব্যবসার সম্পদ ও দেনা ধরে টাকায় হিসাব।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">০৯</span><svg aria-hidden="true"><use href="#wsl-kaaba"></use></svg><div><h3>হজ ও উমরাহ</h3><p>যাওয়ার সময়ের জন্য ধাপে ধাপে গাইড।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">১০</span><svg class="is-line" aria-hidden="true"><use href="#icon-moon"></use></svg><div><h3>রমজান</h3><p>হিজরি ক্যালেন্ডার, সাথে সেহরি ও ইফতারের সময়।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">১১</span><svg aria-hidden="true"><use href="#wsl-wudu"></use></svg><div><h3>নামাজ ও অজুর গাইড</h3><p>দুটিরই পূর্ণ নিয়ম, ধাপে ধাপে শেখানো।</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">১২</span><svg class="is-line" aria-hidden="true"><use href="#icon-watch"></use></svg><div><h3>উইজেট ও ওয়াচ</h3><p>পরের নামাজ হোম স্ক্রিনে, আর আপনার হাতেও।</p></div></li>
+        </ol>
 
         <ul class="cap-extras" aria-label="ওয়াসিলাহ কীভাবে চলে">
           <li><svg aria-hidden="true"><use href="#icon-offline"></use></svg>ইন্টারনেট ছাড়াই চলে</li>
@@ -635,10 +663,10 @@
         </div>
       </section>
 
-      <section class="section reasons" id="why" aria-labelledby="reasons-title">
+      <section class="section reasons" id="why" aria-labelledby="reasons-title" data-word="বাংলা">
         <div class="section-head">
           <p class="section-label">কেন ওয়াসিলাহ</p>
-          <h2 id="reasons-title">বাংলাদেশের জন্য তৈরি, বাংলাদেশের জন্য অনুবাদ করা নয়।</h2>
+          <h2 id="reasons-title">বাংলাদেশের জন্য তৈরি, <em>বাংলাদেশের জন্য অনুবাদ করা নয়।</em></h2>
           <p class="section-sub">বেশিরভাগ ইসলামিক অ্যাপে বাংলা পরে যোগ করা হয়। ওয়াসিলাহ বাংলা দিয়েই শুরু।</p>
         </div>
         <div class="reason-grid">
@@ -665,7 +693,7 @@
         <div class="di-inner">
           <div class="di-copy">
             <p class="section-label di-label"><svg class="di-spark" aria-hidden="true"><use href="#icon-sparkle"></use></svg>ওয়াসিলাহ দীন ইন্টেলিজেন্স</p>
-            <h2 id="di-title">দীন নিয়ে প্রশ্ন করুন। রেফারেন্সসহ উত্তর পান।</h2>
+            <h2 id="di-title">দীন নিয়ে প্রশ্ন করুন। <em>রেফারেন্সসহ উত্তর পান।</em></h2>
             <p class="di-text">নামাজ, রোজা, দোয়া, কুরআন বা প্রতিদিনের আমল নিয়ে প্রশ্নের সহজ উত্তর, সাথে উত্তরটি কোথা থেকে এসেছে তার রেফারেন্স।</p>
             <p class="di-text">যে প্রশ্নে ব্যক্তিগত ফতোয়া দরকার, ওয়াসিলাহ সেখানে অনুমান করে না। আপনাকে একজন যোগ্য আলেমের কাছে পাঠায়। এই সীমাটাই আসল কথা।</p>
             <ul class="di-facts">
@@ -712,7 +740,7 @@
       <section class="section ethos-section" id="share" aria-labelledby="ethos-title">
         <div class="ethos-inner">
           <p class="section-label">সদকায়ে জারিয়া</p>
-          <h2 id="ethos-title">শেয়ার করুন, সওয়াব চলতে থাকবে।</h2>
+          <h2 id="ethos-title">শেয়ার করুন, <em>সওয়াব চলতে থাকবে।</em></h2>
           <p class="ethos-text">ওয়াসিলাহ একটি চলমান সদকা হিসেবে তৈরি। যিনি এর মাধ্যমে সময়মতো নামাজ পড়েন, কুরআনে ফিরে আসেন, বা কিবলা খুঁজে পান, তাঁর সওয়াব চলতে থাকে, তাঁর নিজের জন্য আর যিনি পৌঁছে দিয়েছেন তাঁর জন্যও। আপনার কাজে লাগলে, শেয়ার করুন।</p>
           <div class="share-actions">
             <a class="share-btn share-btn--whatsapp" href="https://wa.me/?text=Assalamu%20Alaikum.%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A7%80%20%E0%A6%AE%E0%A7%81%E0%A6%B8%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A6%A6%E0%A7%87%E0%A6%B0%20%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF%20%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF%20%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%95%20%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%3A%20Wasilah.%20%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A6%AF%E0%A6%BC%2C%20%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%86%E0%A6%A8%2C%20%E0%A6%B9%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B8%2C%20%E0%A6%95%E0%A6%BF%E0%A6%AC%E0%A6%B2%E0%A6%BE%20%E0%A6%93%20%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A4%2C%20%E0%A6%B8%E0%A6%AC%E0%A6%87%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A5%A4%20%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A5%A4%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%AA%E0%A6%A8%20%E0%A6%A8%E0%A7%87%E0%A6%87%E0%A5%A4%20%0Ahttps%3A%2F%2Fwasilah.site%2Fget" target="_blank" rel="noopener" data-share="whatsapp">
@@ -751,7 +779,7 @@
         </style>
         <div class="section-copy narrow">
           <p class="section-label">ওয়াসিলাহ দিয়ে তৈরি করুন</p>
-          <h2 id="build-title">ওয়াসিলাহর নামাজের ইঞ্জিন এবার আপনার নিজের টুলেও।</h2>
+          <h2 id="build-title">ওয়াসিলাহর নামাজের ইঞ্জিন <em>এবার আপনার নিজের টুলেও।</em></h2>
           <p>অ্যাপের পেছনের একই অফলাইন ইঞ্জিন যে কেউ ব্যবহার করতে পারে, বিনামূল্যে। Claude ও অন্য AI অ্যাসিস্ট্যান্টে যোগ করুন, নিজের কোড থেকে কল করুন, অথবা যেকোনো ওয়েবসাইটে লাইভ নামাজের সময় বসিয়ে দিন। শুধু পড়া, কোনো চাবি লাগে না, কোনো খরচ নেই। সদকায়ে জারিয়া, তাই এর ওপর যারা কিছু বানায় তাদের কাছেও সওয়াব পৌঁছায়।</p>
         </div>
         <div class="build-grid">
@@ -801,7 +829,7 @@
         </style>
         <div class="section-copy narrow">
           <p class="section-label">সাধারণ জিজ্ঞাসা</p>
-          <h2 id="quick-faq-title">ডাউনলোডের আগে সংক্ষিপ্ত উত্তর।</h2>
+          <h2 id="quick-faq-title">ডাউনলোডের আগে <em>সংক্ষিপ্ত উত্তর।</em></h2>
         </div>
         <div class="quick-faq-list">
           <details>
@@ -927,8 +955,8 @@
       <svg aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
     </button>
 
-    <script src="/script.js?v=perfect-20260815" defer></script>
+    <script src="/script.js?v=day-20260903" defer></script>
     <script src="/hero-webgl.js?v=khatam-20260815" defer></script>
-    <script src="/next-prayer.js?v=20260815" defer></script>
+    <script src="/next-prayer.js?v=day-20260903" defer></script>
   </body>
 </html>

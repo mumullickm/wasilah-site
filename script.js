@@ -73,7 +73,7 @@ function smartRedirect() {
    page looking empty. */
 function initScrollReveals() {
   const targets = document.querySelectorAll(
-    ".section-copy, .section-head, .guide-card, .cap-tile, .cap-extras li, .deliver-card, .di-copy, .di-step, .reason-card, .faq-list details, .footer-card, .inapp-cta, .site-footer > *"
+    ".section-copy, .section-head, .guide-card, .cap-tile, .cap-index li, .cap-extras li, .deliver-card, .di-copy, .di-step, .reason-card, .faq-list details, .footer-card, .inapp-cta, .site-footer > *, .showcase-copy, .showcase-phones, .day-step, .near-inner, .listen-inner"
   );
 
   if (!targets.length) return;

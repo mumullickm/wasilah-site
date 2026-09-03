@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600;700&family=Amiri:wght@400;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Amiri:wght@400;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <meta property="og:title" content="Wasilah | A free Islamic companion for Bangladesh">
     <meta
@@ -50,7 +50,7 @@
     >
     <meta name="twitter:image" content="https://wasilah.site/og-wasilah-v2.jpg">
     <meta name="twitter:image:alt" content="Wasilah: a free Islamic companion for Bangladesh. Prayer times, Quran, Hadith and Qibla.">
-    <link rel="stylesheet" href="site.css?v=perfect-20260815b">
+    <link rel="stylesheet" href="site.css?v=day-20260903">
 
     <script type="application/ld+json">
       [
@@ -412,7 +412,7 @@
         <div class="hero-stage">
           <p class="hero-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
           <!-- badge caption ratings, both read 2026-08-15: Play 4.8 (public listing), App Store 4.6 (ASC worldwide, 14 ratings, founder screenshot). Update by hand, never script them. -->
-          <h1 id="hero-title" class="hero-display">Stay close to Allah.</h1>
+          <h1 id="hero-title" class="hero-display">Stay <em>close</em> to Allah.</h1>
           <p class="hero-tagline">Prayer times, Quran, Hadith and Qibla. Free, in Bangla, English and Arabic. Works offline.</p>
           <p class="hero-bn" lang="bn">নামাজের সময়, কুরআন, হাদিস ও কিবলা। বিনামূল্যে, অফলাইনেও।</p>
           <div class="hero-cta-row">
@@ -424,6 +424,13 @@
               <img class="store-badge" src="Google_Play.svg?v=20260606b" alt="Get it on Google Play" width="200" height="60">
                 <span class="store-note store-note--rating">4.8 on Google Play</span>
             </a>
+          </div>
+          <div class="day-arc" data-day-arc aria-hidden="true">
+            <svg viewBox="0 0 1000 340" preserveAspectRatio="xMidYMid meet" focusable="false">
+              <line class="arc-horizon" x1="30" y1="270" x2="970" y2="270"/>
+              <path class="arc-base" d="M 30 270 Q 500 -110 970 270"/>
+              <path class="arc-done" d="M 30 270 Q 500 -110 970 270"/>
+            </svg>
           </div>
           <div class="np-shell" hidden>
             <div class="next-prayer" data-next-prayer data-lang="en" role="status" aria-live="off">
@@ -446,10 +453,70 @@
         </div>
       </section>
 
+      <section class="section showcase-section" id="app" aria-labelledby="showcase-title">
+        <div class="showcase-inner">
+          <div class="showcase-copy">
+            <p class="section-label">The app</p>
+            <h2 id="showcase-title">The whole deen, <em>in your pocket.</em></h2>
+            <p>Prayer times, the full Quran, Hadith, duas, Qibla and Zakat, in Bangla, Arabic and English. All of it reads with no connection, and none of it asks for an account.</p>
+            <ul class="showcase-claims">
+              <li><svg aria-hidden="true"><use href="#wsl-salah"></use></svg><span><strong>Exact for where you stand</strong>Times are worked out on your phone from your own location, not read off a city table.</span></li>
+              <li><svg aria-hidden="true"><use href="#wsl-quran"></use></svg><span><strong>The Quran, offline</strong>Every surah in Arabic, with Bangla and English alongside, with no connection needed.</span></li>
+              <li><svg class="is-line" aria-hidden="true"><use href="#icon-shield"></use></svg><span><strong>Your location stays on your phone</strong>Used on the device for prayer times and Qibla, never sent anywhere. No sign-up, no ads.</span></li>
+            </ul>
+          </div>
+          <div class="showcase-phones" aria-hidden="true">
+            <img class="phone phone--l" src="shots/phone-quran.webp" srcset="shots/phone-quran@half.webp 258w, shots/phone-quran.webp 515w" sizes="(max-width: 860px) 27vw, 17vw" alt="" width="515" height="1110" loading="lazy" decoding="async">
+            <img class="phone phone--c" src="shots/phone-home.webp" srcset="shots/phone-home@half.webp 258w, shots/phone-home.webp 515w" sizes="(max-width: 860px) 27vw, 17vw" alt="" width="515" height="1110" loading="lazy" decoding="async">
+            <img class="phone phone--r" src="shots/phone-salah.webp" srcset="shots/phone-salah@half.webp 258w, shots/phone-salah.webp 515w" sizes="(max-width: 860px) 27vw, 17vw" alt="" width="515" height="1110" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </section>
+
+      <section class="section day-section" id="day" aria-labelledby="day-title">
+        <div class="section-copy is-left">
+          <p class="section-label">A day with Wasilah</p>
+          <h2 id="day-title">Five times a day, <em>it is already there.</em></h2>
+          <p>Wasilah is shaped like the day it keeps. This is what it does at each prayer.</p>
+        </div>
+        <ol class="day-line" role="list">
+          <li class="day-step">
+            <span class="day-ar" lang="ar">فجر</span>
+            <p class="day-kicker">Fajr</p>
+            <h3>The adhan wakes you</h3>
+            <p>A notification at the exact minute for your location. In Ramadan, sehri time sits on the same screen.</p>
+          </li>
+          <li class="day-step">
+            <span class="day-ar" lang="ar">ظهر</span>
+            <p class="day-kicker">Dhuhr</p>
+            <h3>On the home screen, and the wrist</h3>
+            <p>The next prayer in a widget, and on your watch. On Fridays, Jumu'ah takes Dhuhr's place on its own.</p>
+          </li>
+          <li class="day-step">
+            <span class="day-ar" lang="ar">عصر</span>
+            <p class="day-kicker">Asr</p>
+            <h3>A surah on the way home</h3>
+            <p>The full Quran, Arabic with Bangla and English beside it, with no connection needed.</p>
+          </li>
+          <li class="day-step">
+            <span class="day-ar" lang="ar">مغرب</span>
+            <p class="day-kicker">Maghrib</p>
+            <h3>Iftar, then the evening adhkar</h3>
+            <p>The countdown to iftar in Ramadan, and the evening remembrance right after the prayer.</p>
+          </li>
+          <li class="day-step">
+            <span class="day-ar" lang="ar">عشاء</span>
+            <p class="day-kicker">Isha</p>
+            <h3>A hadith before sleep</h3>
+            <p>Authentic narrations in three languages, the 99 Names, and the duas for the night.</p>
+          </li>
+        </ol>
+      </section>
+
       <section class="section learn-section" id="learn" aria-labelledby="learn-title">
         <div class="section-copy narrow">
           <p class="section-label">Learn to worship</p>
-          <h2 id="learn-title">New to Salah? Wasilah teaches you, step by step.</h2>
+          <h2 id="learn-title">New to Salah? Wasilah teaches you, <em>step by step.</em></h2>
           <p>The full method of all five daily prayers and Witr, and of wudu, taught clearly in Bangla, Arabic and English. The two guides at the heart of Wasilah.</p>
         </div>
         <div class="guide-grid">
@@ -536,6 +603,15 @@
         </div>
       </section>
 
+      <section class="section near-section" id="near" aria-label="Qur'an 2:186, I am near">
+        <div class="near-halo" aria-hidden="true"></div>
+        <div class="near-inner">
+          <p class="near-ar" lang="ar" dir="rtl">فَإِنِّي قَرِيبٌ</p>
+          <p class="near-en">"I am near."</p>
+          <p class="near-ref">Al-Baqarah, 2:186</p>
+        </div>
+      </section>
+
       <section class="section listen-section" id="quran-youtube" aria-labelledby="listen-title">
         <style>
           .listen-section .listen-cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 13px 24px; border-radius: var(--r-pill); background: var(--surface-1); border: 1px solid var(--border-2); box-shadow: var(--edge-top); color: var(--ink-strong); font-weight: 600; text-decoration: none; transition: background 0.2s ease, border-color 0.2s ease; }
@@ -545,7 +621,7 @@
         </style>
         <div class="section-copy narrow">
           <p class="section-label">Listen</p>
-          <h2 id="listen-title">The complete Qur'an, on YouTube.</h2>
+          <h2 id="listen-title">The complete Qur'an, <em>on YouTube.</em></h2>
           <p>All 114 surahs recited in full by Sheikh Yasser Al Dosari, with the English translation on screen and a timestamp for every ayah. Play one surah, or let the whole mushaf run in order.</p>
           <p lang="bn">১১৪টি সূরা, সম্পূর্ণ তেলাওয়াত, ইংরেজি অনুবাদসহ।</p>
           <a class="listen-cta" href="https://www.youtube.com/playlist?list=PLbXMSlg6mVDE" target="_blank" rel="noopener">
@@ -557,74 +633,26 @@
       </section>
 
       <section class="section deliver-section" id="features" aria-labelledby="features-title">
-        <div class="section-copy narrow">
+        <div class="section-copy is-left">
           <p class="section-label">What you get</p>
-          <h2 id="features-title">One app for the whole day.</h2>
+          <h2 id="features-title">One app for the <em>whole day.</em></h2>
           <p>No account, no ads, nothing to buy. All of it lives on your phone and reads with no connection.</p>
         </div>
 
-        <div class="cap-grid">
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-salah"></use></svg>
-            <h3>Prayer times</h3>
-            <p>Your exact location, with a live countdown to the next salah.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-mosque"></use></svg>
-            <h3>Adhan</h3>
-            <p>A notification for every prayer, and Jumu'ah in place of Dhuhr on Fridays.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-qibla"></use></svg>
-            <h3>Qibla</h3>
-            <p>The direction of the Kaaba, wherever you are standing.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-quran"></use></svg>
-            <h3>Quran</h3>
-            <p>The full Quran in Arabic, with Bangla and English alongside.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-hadith"></use></svg>
-            <h3>Hadith</h3>
-            <p>Authentic narrations, Arabic with Bangla and English together.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-allah"></use></svg>
-            <h3>99 Names</h3>
-            <p>Asma ul Husna, each with its meaning.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-dua"></use></svg>
-            <h3>Duas</h3>
-            <p>Supplications and daily remembrance for every occasion.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-zakat"></use></svg>
-            <h3>Zakat</h3>
-            <p>Worked out in Taka across cash, gold, savings, business assets and liabilities.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-kaaba"></use></svg>
-            <h3>Hajj &amp; Umrah</h3>
-            <p>A step-by-step guide for when you go.</p>
-          </article>
-          <article class="cap-tile">
-            <svg aria-hidden="true"><use href="#icon-moon"></use></svg>
-            <h3>Ramadan</h3>
-            <p>Hijri calendar, with sehri and iftar times.</p>
-          </article>
-          <article class="cap-tile">
-            <svg class="is-fill" aria-hidden="true"><use href="#wsl-wudu"></use></svg>
-            <h3>Salah &amp; Wudu guides</h3>
-            <p>The full method of both, taught step by step.</p>
-          </article>
-          <article class="cap-tile">
-            <svg aria-hidden="true"><use href="#icon-watch"></use></svg>
-            <h3>Widget &amp; Watch</h3>
-            <p>Your next prayer on the home screen, and on your wrist.</p>
-          </article>
-        </div>
+        <ol class="cap-index" role="list">
+          <li><span class="cap-num" aria-hidden="true">01</span><svg aria-hidden="true"><use href="#wsl-salah"></use></svg><div><h3>Prayer times</h3><p>Your exact location, with a live countdown to the next salah.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">02</span><svg aria-hidden="true"><use href="#wsl-mosque"></use></svg><div><h3>Adhan</h3><p>A notification for every prayer, and Jumu'ah in place of Dhuhr on Fridays.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">03</span><svg aria-hidden="true"><use href="#wsl-qibla"></use></svg><div><h3>Qibla</h3><p>The direction of the Kaaba, wherever you are standing.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">04</span><svg aria-hidden="true"><use href="#wsl-quran"></use></svg><div><h3>Quran</h3><p>The full Quran in Arabic, with Bangla and English alongside.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">05</span><svg aria-hidden="true"><use href="#wsl-hadith"></use></svg><div><h3>Hadith</h3><p>Authentic narrations, Arabic with Bangla and English together.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">06</span><svg aria-hidden="true"><use href="#wsl-allah"></use></svg><div><h3>99 Names</h3><p>Asma ul Husna, each with its meaning.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">07</span><svg aria-hidden="true"><use href="#wsl-dua"></use></svg><div><h3>Duas</h3><p>Supplications and daily remembrance for every occasion.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">08</span><svg aria-hidden="true"><use href="#wsl-zakat"></use></svg><div><h3>Zakat</h3><p>Worked out in Taka across cash, gold, savings, business assets and liabilities.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">09</span><svg aria-hidden="true"><use href="#wsl-kaaba"></use></svg><div><h3>Hajj &amp; Umrah</h3><p>A step-by-step guide for when you go.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">10</span><svg class="is-line" aria-hidden="true"><use href="#icon-moon"></use></svg><div><h3>Ramadan</h3><p>Hijri calendar, with sehri and iftar times.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">11</span><svg aria-hidden="true"><use href="#wsl-wudu"></use></svg><div><h3>Salah &amp; Wudu guides</h3><p>The full method of both, taught step by step.</p></div></li>
+          <li><span class="cap-num" aria-hidden="true">12</span><svg class="is-line" aria-hidden="true"><use href="#icon-watch"></use></svg><div><h3>Widget &amp; Watch</h3><p>Your next prayer on the home screen, and on your wrist.</p></div></li>
+        </ol>
 
         <ul class="cap-extras" aria-label="How Wasilah behaves">
           <li><svg aria-hidden="true"><use href="#icon-offline"></use></svg>Works with no connection</li>
@@ -671,10 +699,10 @@
         </div>
       </section>
 
-      <section class="section reasons" id="why" aria-labelledby="reasons-title">
+      <section class="section reasons" id="why" aria-labelledby="reasons-title" data-word="বাংলা">
         <div class="section-head">
           <p class="section-label">Why Wasilah</p>
-          <h2 id="reasons-title">Made for Bangladesh, not adapted for it.</h2>
+          <h2 id="reasons-title">Made for Bangladesh, <em>not adapted for it.</em></h2>
           <p class="section-sub">Most Islamic apps treat Bangla as an afterthought. Wasilah is built around it.</p>
         </div>
         <div class="reason-grid">
@@ -702,7 +730,7 @@
         <div class="di-inner">
           <div class="di-copy">
             <p class="section-label di-label"><svg class="di-spark" aria-hidden="true"><use href="#icon-sparkle"></use></svg>Wasilah Deen Intelligence</p>
-            <h2 id="di-title">Ask about the deen. Get an answer with references.</h2>
+            <h2 id="di-title">Ask about the deen. <em>Get an answer with references.</em></h2>
             <p class="di-text">Questions about salah, fasting, duas, the Quran or daily practice, answered plainly, with references to where the answer comes from.</p>
             <p class="di-text">When a question needs a personal ruling, Wasilah does not guess. It points you to a qualified scholar. That limit is the point.</p>
             <p class="di-bn" lang="bn">প্রতিদিন তিনটি প্রশ্ন। সম্পূর্ণ বিনামূল্যে।</p>
@@ -750,7 +778,7 @@
       <section class="section ethos-section" id="share" aria-labelledby="ethos-title">
         <div class="ethos-inner">
           <p class="section-label">Sadaqah jariyah</p>
-          <h2 id="ethos-title">Share it, and the reward continues.</h2>
+          <h2 id="ethos-title">Share it, and <em>the reward continues.</em></h2>
           <p class="ethos-text">Wasilah is built as a continuing charity. Whoever prays on time, returns to the Quran, or finds the qibla through it carries a reward that keeps giving, for them and for whoever passed it on. If it helps you, share it.</p>
           <p class="ethos-bn" lang="bn">যাঁর কাজে লাগবে, তাঁর সাথে শেয়ার করুন।</p>
           <div class="share-actions">
@@ -792,7 +820,7 @@
         </style>
         <div class="section-copy narrow">
           <p class="section-label">Build with Wasilah</p>
-          <h2 id="build-title">Take Wasilah's prayer engine into your own tools.</h2>
+          <h2 id="build-title">Take Wasilah's prayer engine <em>into your own tools.</em></h2>
           <p>The same offline engine behind the app is open for anyone to use. Add it to Claude and other AI assistants, call it from your code, or drop live prayer times onto any website. Read only, no key, no cost. Sadaqah jariyah, so the reward reaches whoever builds on it too.</p>
         </div>
         <div class="build-grid">
@@ -842,7 +870,7 @@
         </style>
         <div class="section-copy narrow">
           <p class="section-label">Questions, answered</p>
-          <h2 id="quick-faq-title">Quick answers before you download.</h2>
+          <h2 id="quick-faq-title">Quick answers <em>before you download.</em></h2>
         </div>
         <div class="quick-faq-list">
           <details>
@@ -968,8 +996,8 @@
       <svg aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
     </button>
 
-    <script src="script.js?v=perfect-20260815" defer></script>
+    <script src="script.js?v=day-20260903" defer></script>
     <script src="hero-webgl.js?v=khatam-20260815" defer></script>
-    <script src="next-prayer.js?v=20260815" defer></script>
+    <script src="next-prayer.js?v=day-20260903" defer></script>
   </body>
 </html>
