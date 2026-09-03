@@ -1793,7 +1793,9 @@ html[lang="bn"] .arc-time { font-family: var(--font-bn); letter-spacing: 0.04em;
   width: auto;
   max-width: 250px;
   height: auto;
-  border-radius: clamp(24px, 3.4vw, 50px);
+  /* the frame is cut out in the image (alpha, r=48 of 515); the box radius
+     matches it so the shadow hugs the real corner, not the crop */
+  border-radius: 9.3% 9.3% 0 0 / 4.3% 4.3% 0 0;
   box-shadow: var(--shadow-device);
   transform: translateY(var(--lift, 0));
 }
