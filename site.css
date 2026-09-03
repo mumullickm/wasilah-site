@@ -1681,7 +1681,7 @@ main, .site-footer { position: relative; z-index: 1; }
 
 /* ============================================================
    2026-09-03 "A day, kept": the editorial pass.
-   A serif display voice (Fraunces), the live day arc in the hero, the
+   The live day arc in the hero (headings stay Urbanist, one gold phrase), the
    product itself on the page, a day-shaped narrative, one ayah as a
    pause, and the feature grid retired for an index. Source order does
    the overriding at equal or higher specificity; no earlier rule was
@@ -1689,44 +1689,10 @@ main, .site-footer { position: relative; z-index: 1; }
    still stand: the arc and the ayah are components, not surfaces.
    ============================================================ */
 :root {
-  --font-display: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
 }
 
-/* ---- display voice ------------------------------------------ */
-html:not([lang="bn"]) h1,
-html:not([lang="bn"]) h2,
-html:not([lang="bn"]) .display {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-variation-settings: "SOFT" 30, "opsz" 144;
-  letter-spacing: -0.018em;
-}
-html:not([lang="bn"]) #hero-title {
-  margin-top: 22px;
-  font-weight: 300;
-  font-size: clamp(3rem, 8.6vw, 6.8rem);
-  line-height: 1;
-  letter-spacing: -0.03em;
-}
-@media (max-width: 460px) {
-  html:not([lang="bn"]) #hero-title { font-size: clamp(2.4rem, 11.5vw, 3.1rem); }
-}
-html:not([lang="bn"]) .section-head h2,
-html:not([lang="bn"]) .section-copy h2,
-html:not([lang="bn"]) .ethos-inner h2,
-html:not([lang="bn"]) .di-section h2 {
-  font-weight: 400;
-  font-size: clamp(2.1rem, 4.2vw, 3.4rem);
-  line-height: 1.06;
-  letter-spacing: -0.022em;
-}
-h1 em, h2 em, .display em {
-  font-style: italic;
-  font-weight: 300;
-  color: var(--gold);
-  font-variation-settings: "SOFT" 60, "opsz" 144;
-}
-html[lang="bn"] h1 em, html[lang="bn"] h2 em { font-style: normal; font-weight: inherit; }
+/* the accent is colour only: one phrase in gold, same face, same weight */
+h1 em, h2 em, .display em { font-style: normal; font-weight: inherit; color: var(--gold); }
 .hero--niche .hero-tagline { font-size: clamp(1.08rem, 1.7vw, 1.28rem); max-width: 46ch; }
 
 /* left-set section heads, so the page stops centring everything */
@@ -1792,9 +1758,9 @@ html[lang="bn"] .arc-time { font-family: var(--font-bn); letter-spacing: 0.04em;
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   gap: clamp(28px, 5vw, 72px);
-  align-items: end;
+  align-items: center;
 }
-.showcase-copy { padding-bottom: clamp(48px, 7vw, 110px); text-align: left; max-width: 520px; }
+.showcase-copy { padding-bottom: clamp(32px, 5vw, 80px); text-align: left; max-width: 520px; }
 .showcase-copy h2 { margin-top: 14px; }
 .showcase-copy > p { margin-top: 18px; color: var(--ink-dim); font-size: 1.05rem; max-width: 44ch; }
 .showcase-claims { margin-top: 30px; display: grid; gap: 18px; }
@@ -1822,11 +1788,13 @@ html[lang="bn"] .arc-time { font-family: var(--font-bn); letter-spacing: 0.04em;
           mask-image: linear-gradient(180deg, #000 70%, transparent 100%);
 }
 .phone {
-  width: clamp(120px, 17vw, 250px);
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  max-width: 250px;
   height: auto;
   border-radius: clamp(24px, 3.4vw, 50px);
   box-shadow: var(--shadow-device);
-  flex: 0 0 auto;
   transform: translateY(var(--lift, 0));
 }
 .phone--c { z-index: 2; }
@@ -1891,7 +1859,6 @@ html[lang="bn"] .arc-time { font-family: var(--font-bn); letter-spacing: 0.04em;
   color: var(--gold-deep);
 }
 .day-step h3 { margin-top: 6px; font-size: 1.22rem; font-weight: 600; color: var(--ink-strong); letter-spacing: -0.01em; }
-html:not([lang="bn"]) .day-step h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; font-variation-settings: "SOFT" 30, "opsz" 32; }
 .day-step p:not(.day-kicker) { margin-top: 8px; color: var(--ink-dim); font-size: 0.95rem; line-height: 1.55; max-width: 26ch; }
 @media (max-width: 900px) {
   .day-line { grid-template-columns: 1fr; padding-top: 0; padding-left: 28px; gap: 30px; }
@@ -1924,8 +1891,7 @@ html:not([lang="bn"]) .day-step h3 { font-family: var(--font-display); font-weig
   direction: rtl;
   letter-spacing: 0;
 }
-.near-en { margin-top: 8px; font-size: clamp(1.5rem, 3.1vw, 2.5rem); color: var(--ink-strong); }
-html:not([lang="bn"]) .near-en { font-family: var(--font-display); font-weight: 300; font-style: italic; font-variation-settings: "SOFT" 60, "opsz" 72; }
+.near-en { margin-top: 8px; font-size: clamp(1.4rem, 2.8vw, 2.2rem); font-weight: 300; color: var(--ink-strong); letter-spacing: -0.01em; }
 html[lang="bn"] .near-en { font-family: var(--font-bn); font-weight: 500; }
 .near-ref {
   margin-top: 18px;
@@ -1956,7 +1922,7 @@ html[lang="bn"] .near-en { font-family: var(--font-bn); font-weight: 500; }
   transition: padding-left 0.3s var(--ease);
 }
 .cap-index li:hover { padding-left: 8px; }
-.cap-num { font-family: var(--font-display); font-size: 1.05rem; color: var(--gold-deep); font-variant-numeric: tabular-nums; }
+.cap-num { font-family: var(--font); font-weight: 600; font-size: 0.95rem; color: var(--gold-deep); font-variant-numeric: tabular-nums; }
 html[lang="bn"] .cap-num { font-family: var(--font-bn); }
 .cap-index svg { width: 26px; height: 26px; fill: var(--gold); opacity: 0.85; }
 .cap-index svg.is-line { fill: none; stroke: var(--gold); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -1966,22 +1932,7 @@ html[lang="bn"] .cap-num { font-family: var(--font-bn); }
 @media (max-width: 760px) { .cap-index { grid-template-columns: 1fr; } }
 
 /* ---- why: the words carry it, the boxes go ------------------- */
-.reasons { position: relative; overflow: hidden; }
-.reasons::before {
-  content: attr(data-word);
-  position: absolute;
-  left: 50%;
-  top: 54%;
-  transform: translate(-50%, -50%);
-  font-family: var(--font-bn);
-  font-weight: 700;
-  font-size: clamp(9rem, 28vw, 26rem);
-  line-height: 1;
-  color: rgba(241, 213, 146, 0.032);
-  pointer-events: none;
-  white-space: nowrap;
-  letter-spacing: -0.02em;
-}
+.reasons { position: relative; }
 .reasons .section-head { position: relative; text-align: left; margin-left: 0; max-width: var(--wrap); margin-inline: auto; }
 .reasons .section-head .section-label::before { display: none; }
 .reasons .section-head h2 { max-width: 22ch; }
@@ -1999,19 +1950,11 @@ html[lang="bn"] .cap-num { font-family: var(--font-bn); }
   transform: none;
 }
 .reason-card h3 { color: var(--gold); }
-html:not([lang="bn"]) .reason-card h3 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.55rem;
-  letter-spacing: -0.01em;
-  font-variation-settings: "SOFT" 30, "opsz" 32;
-}
 
 /* fold tuning, measured at 1440x900: the bar must sit above the fold */
 .hero.hero--niche { padding-top: clamp(56px, 8vh, 112px); padding-bottom: clamp(56px, 9vh, 96px); }
 .day-arc { width: min(100%, 780px); margin-top: clamp(22px, 3.2vw, 34px); }
-html:not([lang="bn"]) .day-step h3 { font-size: 1.32rem; }
 @media (max-width: 860px) {
   .showcase-phones { gap: 8px; height: clamp(240px, 66vw, 420px); }
-  .phone { width: clamp(96px, 28vw, 200px); }
+  .phone { max-width: 200px; }
 }
